@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "titre": "Pr\u00e9parer le rapport de projet",
+        "description": "R\u00e9diger et finaliser le rapport du mini projet pour le cours de G\u00e9nie Logiciel.",
+        "priorite": "haute",
+        "date_limite": "2025-02-10",
+        "responsable_nom": "Diop",
+        "responsable_prenom": "Mamadou",
+        "statut": "\u00e0 faire",
+        "date_creer": "2025-01-03"
+    },
+    {
+        "id": 2,
+        "titre": "R\u00e9viser le code PHP",
+        "description": "V\u00e9rifier la logique des fonctions et supprimer les d\u00e9pendances inutiles.",
+        "priorite": "moyenne",
+        "date_limite": "2026-02-07",
+        "responsable_nom": "Fall",
+        "responsable_prenom": "Awa",
+        "statut": "termin\u00e9e",
+        "date_creer": "2026-02-02"
+    },
+    {
+        "id": 3,
+        "titre": "Cr\u00e9er interface Bootstrap",
+        "description": "Mettre en place des cartes pour afficher les statistiques du tableau de bord.",
+        "priorite": "basse",
+        "date_limite": "2026-02-15",
+        "responsable_nom": "Ndiaye",
+        "responsable_prenom": "Cheikh",
+        "statut": "\u00e0 faire",
+        "date_creer": "2026-02-01"
+    },
+    {
+        "id": 4,
+        "titre": "Tester la fonction ajout",
+        "description": "Ajouter plusieurs t\u00e2ches dans le fichier JSON pour v\u00e9rifier la coh\u00e9rence du CRUD.",
+        "priorite": "haute",
+        "date_limite": "2026-02-05",
+        "responsable_nom": "Ba",
+        "responsable_prenom": "Fatou",
+        "statut": "termin\u00e9e",
+        "date_creer": "2026-01-30"
+    },
+    {
+        "id": 5,
+        "titre": "Mettre \u00e0 jour la documentation",
+        "description": "Compl\u00e9ter la documentation technique du projet avec les derni\u00e8res modifications.",
+        "priorite": "moyenne",
+        "date_limite": "2026-02-12",
+        "responsable_nom": "Sow",
+        "responsable_prenom": "Ibrahima",
+        "statut": "en cours",
+        "date_creer": "2026-02-03"
+    },
+    {
+        "id": 6,
+        "titre": "Corriger les erreurs JSON",
+        "description": "V\u00e9rifier la structure du fichier JSON et corriger les erreurs \u00e9ventuelles.",
+        "priorite": "haute",
+        "date_limite": "2026-02-06",
+        "responsable_nom": "Diallo",
+        "responsable_prenom": "Mariama",
+        "statut": "en cours",
+        "date_creer": "2026-02-02"
+    },
+    {
+        "id": 7,
+        "titre": "Cr\u00e9er un script de seed",
+        "description": "\u00c9crire un script PHP pour ins\u00e9rer automatiquement des t\u00e2ches de test dans le fichier JSON.",
+        "priorite": "basse",
+        "date_limite": "2026-02-20",
+        "responsable_nom": "Camara",
+        "responsable_prenom": "Abdoulaye",
+        "statut": "\u00e0 faire",
+        "date_creer": "2026-02-01"
+    },
+    {
+        "id": 8,
+        "titre": "Tester la fonction supprimer",
+        "description": "Supprimer une t\u00e2che et v\u00e9rifier que le fichier JSON est bien mis \u00e0 jour.",
+        "priorite": "moyenne",
+        "date_limite": "2026-02-08",
+        "responsable_nom": "Gueye",
+        "responsable_prenom": "Khady",
+        "statut": "en cours",
+        "date_creer": "2026-02-02"
+    },
+    {
+        "id": 9,
+        "titre": "Optimiser le code",
+        "description": "R\u00e9duire la duplication de code et centraliser les fonctions utilitaires.",
+        "priorite": "haute",
+        "date_limite": "2026-02-09",
+        "responsable_nom": "Kane",
+        "responsable_prenom": "Touty",
+        "statut": "\u00e0 faire",
+        "date_creer": "2026-02-03"
+    },
+    {
+        "id": 10,
+        "titre": "Pr\u00e9parer la soutenance",
+        "description": "Cr\u00e9er une pr\u00e9sentation PowerPoint pour la soutenance du projet.",
+        "priorite": "moyenne",
+        "date_limite": "2026-02-18",
+        "responsable_nom": "FALL",
+        "responsable_prenom": "Seynabou",
+        "statut": "\u00e0 faire",
+        "date_creer": "2026-02-01"
+    }
+]
